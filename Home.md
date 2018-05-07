@@ -6,7 +6,7 @@ pile.js是一套基于 react 的移动端组件库，分为8类，52个组件，
 ![架构图](http://es-static.xiaojukeji.com/static/web/activity/jimuwiki/jcjgt.png)
 
 ## 包含的组件
-![组件](http://es-static.xiaojukeji.com/static/web/activity/pile/pile.png)
+![架构图](http://es-static.xiaojukeji.com/static/web/activity/pile/pilejgt.png)
 
 ## 覆盖机型
 Android4.0系统以上，MHA-AL00、HUAWEI NXT-AL10 、EVA-AL10、OPPO R9S、VIVI X7、xiaomi MI5
